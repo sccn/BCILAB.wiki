@@ -2430,14 +2430,11 @@ First, the function is declared as usual, and parameters are documented
 
 ``` matlab
 function run_writetcp(varargin)
-
-<br/>
+```
 
 Then, the mandatory GUI name of the function is declared.
 
-<br/>
-
-<source lang="matlab">
+``` matlab
 declare_properties('name','TCP');
 ```
 
